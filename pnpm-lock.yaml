@@ -40,8 +40,8 @@ importers:
         specifier: 21.1.3
         version: 21.1.3(@types/node@26.6.12)
       tsc-alias:
-        specifier: 1.9.12
-        version: 1.9.12
+        specifier: 1.9.13
+        version: 1.9.13
       tsconfig-paths:
         specifier: 4.2.0
         version: 4.2.0
@@ -1595,8 +1595,8 @@ packages:
     peerDependencies:
       typescript: '>=4.8.4'
 
-  tsc-alias@1.9.12:
-    resolution: {integrity: sha512-HjJkH/nESV8uTmxuuqJ69/qddm1ZEP5ODDw3VWjkfcd/SIgBzLRHZDOjYdMn0PhXNpDOF6Z1oOEkFdkTLDZ3sA==}
+  tsc-alias@1.9.13:
+    resolution: {integrity: sha512-gW5uab+uJejztwmqHxRPMrY8zcfvOHtjpzvdyBEuGsnRJW6//YTRmfuIp/H8qci6e5kcwVO6cEsDqXUBuykFXQ==}
     engines: {node: '>=16.20.2'}
     hasBin: true
 
@@ -3245,7 +3245,7 @@ snapshots:
     dependencies:
       typescript: 6.0.3
 
-  tsc-alias@1.9.12:
+  tsc-alias@1.9.13:
     dependencies:
       chokidar: 3.6.0
       commander: 9.5.0
